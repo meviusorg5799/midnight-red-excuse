@@ -1,0 +1,1 @@
+The build is red at midnight because my 11:59 'final fix' had the confidence of a green badge and the test coverage of a horoscope.
